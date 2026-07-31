@@ -8,12 +8,12 @@ The story follows Mara Vale as she learns to locate a restaurant fire in the pas
 
 ### Download
 
-- `the-blue-chair.epub` — reflowable edition for Apple Books, Kobo, Calibre, and Kindle Send to Kindle
-- `the-blue-chair.pdf` — designed 6 × 9 inch print/read edition
-- `the-blue-chair.html` — accessible browser edition (keep the `assets` folder beside it)
-- `the-blue-chair.docx` — editable manuscript edition
-- `the-blue-chair-cover.jpg` — high-resolution cover
-- `the-blue-chair-source.md` — clean source manuscript
+- [Download EPUB](the-blue-chair.epub) — reflowable edition for Apple Books, Kobo, Calibre, and Kindle Send to Kindle
+- [Download PDF](the-blue-chair.pdf) — designed 6 × 9 inch print/read edition
+- [Open HTML edition](the-blue-chair.html) — accessible browser edition
+- [Download DOCX](the-blue-chair.docx) — editable manuscript edition
+- [View cover](the-blue-chair-cover.jpg) — high-resolution artwork
+- [Read source manuscript](the-blue-chair-source.md) — clean Markdown source
 
 MOBI is intentionally not included: Amazon retired MOBI for new Send to Kindle uploads. The EPUB is the current Kindle-compatible delivery file.
 
